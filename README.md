@@ -52,7 +52,7 @@ the counters.
   event rules, schedules, alerts and script checks.
 - [Adding a datasource](specs/add-datasource.md): source inspection, parsers,
   retrieval, preprocessing, GeoJSON output and uMap layers. A reusable
-  [`traficinfo-add-datasource` skill](specs/skills/traficinfo-add-datasource/SKILL.md)
+  [`traficinfo-add-datasource` skill](.agents/skills/traficinfo-add-datasource/SKILL.md)
   follows the same workflow.
 - [Data source functions](dsfunctions/README.md) and [parsers](parsers/README.md):
   module usage and behavior.
